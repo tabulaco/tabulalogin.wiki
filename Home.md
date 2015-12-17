@@ -18,6 +18,7 @@ apiRoutes.authenticator = function(body, callback){
 	var auth = true;
 	callback(auth);
 };
+apiRoutes.expiration = 3600; //Expiration of token in seconds
 apiRoutes.setup();
 //All routes that are being protected, must be defined inside .routes
 apiRoutes.routes.get("/", function(req, res){
