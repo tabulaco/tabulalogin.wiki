@@ -1,6 +1,6 @@
 Welcome to the tabulalogin wiki!
 
-This library manage the authentication of Tabula project using JWT. To use it, download it inside `node-modules` and install dependencies using `npm install`
+This library manage the authentication of Tabula project using JWT. To use it, clone it inside `node-modules` and install dependencies using `npm install`
 
 All the protected pages will be served under `/api`. Authentication is made over `/api/authenticate`
 # Usage
